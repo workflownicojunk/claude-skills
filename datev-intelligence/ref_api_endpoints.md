@@ -9,7 +9,7 @@
 
 ## Working Endpoints
 
-### Kontoblatt — Account Ledger (v2)
+### Kontoblatt: Account Ledger (v2)
 ```
 POST /awre-fibu-gateway/api/v2/kontoblatt/clients/671912-20048/fiscal-years/{YYYY-MM-DD}/accounts/{SKR03 × 10000}
   ?fiscal-year-month-start=1&fiscal-year-month-end=12&ausziffern=ALL&sort=
@@ -53,7 +53,7 @@ Auth: credentials: include (session cookies)
 }
 ```
 
-### SuSa — Trial Balance (v3)
+### SuSa: Trial Balance (v3)
 ```
 GET /awre-fibu-gateway/api/v3/susa/clients/671912-20048/fiscal-years/{YYYY-MM-DD}/months/{1-12}
 Headers: X-Requested-With: kontoblatt
@@ -81,7 +81,7 @@ Base: https://bwadashboardfrontend.apps.datev.de/api/amr/bwadashboardbackend/api
 /fiscal-years/{YYYYMMDD}/enddate/{YYYYMMDD}/overviewValues?language=de
 /fiscal-years/{YYYYMMDD}/enddate/{YYYYMMDD}/comparedate/{YYYYMMDD}/cumulativeValues/false/detailValuesWithAccounts?language=de
 ```
-**Auth:** Requires in-memory Angular OAuth Bearer token — NOT accessible via fetch() from evaluate_script.
+**Auth:** Requires in-memory Angular OAuth Bearer token: NOT accessible via fetch() from evaluate_script.
 **Workaround:** Extract rendered DOM content instead.
 
 ## Non-Working Endpoints (HTTP 400/403/404)

@@ -1,4 +1,4 @@
-# 4leads Automation Triggers — Vollständige Dokumentation
+# 4leads Automation Triggers: Vollständige Dokumentation
 
 **Generated:** 2026-02-22T03:30:00+01:00
 **Source:** https://app.4leads.net/processes/cockpit/edit (Automation Builder)
@@ -21,11 +21,11 @@
 
 ### Neuer Kontakt (type: 140000)
 - **Beschreibung:** Startet durch das Erstellen eines neuen Kontakts. Kann genau einmal pro Kontakt ausgelöst werden.
-- **Config:** Keine — automatisch
+- **Config:** Keine: automatisch
 
 ### Änderung Kontakt (type: 145000)
 - **Beschreibung:** Startet durch Ändern der Kontakt-Stammdaten. Nur Stammsatzfelder, nicht globale Zusatzfelder.
-- **Config:** Keine — automatisch
+- **Config:** Keine: automatisch
 - **Hinweis:** Erstellung löst ebenfalls aus. Mehrere Änderungen können zusammengefasst werden.
 
 ### Automationen-Ziel erreicht (type: 146000)
@@ -112,7 +112,7 @@
 
 ### make / Integromat (type: 17100)
 - **Beschreibung:** Verbindung mit Make/Integromat.
-- **Config:** Keine — nach Speichern als Action in Make verfügbar
+- **Config:** Keine: nach Speichern als Action in Make verfügbar
 
 ### Zapier Trigger (type: 130000)
 - **Beschreibung:** Wartet auf Aktion von Zapier.

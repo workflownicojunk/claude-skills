@@ -1,4 +1,4 @@
-# 4leads Actions & Conditions — Vollständige Dokumentation
+# 4leads Actions & Conditions: Vollständige Dokumentation
 
 **Generated:** 2026-02-22T03:35:00+01:00
 **Source:** https://app.4leads.net/processes/cockpit/edit (Automation Builder)
@@ -62,7 +62,7 @@
 ### Follow-Up stoppen (type: 27500)
 - **Beschreibung:** Einen laufenden Follow-Up/E-Mail-Funnel stoppen
 - **Config:** Follow-Up-Selector
-- **Verwendung in Bestand:** Freebie (2-2) — Tripwire-Funnel stoppen bei Kauf
+- **Verwendung in Bestand:** Freebie (2-2): Tripwire-Funnel stoppen bei Kauf
 
 ### Opt-in-Prozess (type: 180000)
 - **Beschreibung:** Opt-in-/Double-Opt-in-Prozess für den Kontakt auslösen
@@ -79,7 +79,7 @@
 ### Themenbereiche ändern (type: 120000)
 - **Beschreibung:** Themenbereiche/Content-Kategorien für den Kontakt freischalten oder sperren
 - **Config:** Themenbereich-Selector + Aktion (freischalten/sperren)
-- **Verwendung in Bestand:** Freebie (2-2) — Themenbereiche bei TW-Kauf freischalten
+- **Verwendung in Bestand:** Freebie (2-2): Themenbereiche bei TW-Kauf freischalten
 
 ### Benutzerzugriff ändern (type: 130000)
 - **Beschreibung:** Zugriffsrechte für geschützte Bereiche ändern
@@ -172,7 +172,7 @@
 
 ## Conditions & Branching System
 
-### Bedingung (If/Else — type: 200)
+### Bedingung (If/Else, type: 200)
 - **Pfade:** Genau 2 (Ja-Pfad / Nein-Pfad)
 - **Zusammenführung:** Pfade laufen nach dem Branch-Block weiter in den gemeinsamen Flow
 - **Verschachtelung:** Sequentiell (Condition nach Condition), nicht innerhalb eines Pfads verschachtelt
@@ -184,12 +184,12 @@
   - Ist in Smartliste / nicht in Smartliste
   - E-Mail-Status (aktiv/inaktiv)
 
-### Verteilen (A/B-Split — type: 300)
+### Verteilen (A/B-Split, type: 300)
 - **Pfade:** 2 oder mehr (konfigurierbar)
 - **Verteilung:** Prozentuale Gewichtung (z.B. 50/50 oder 70/30)
 - **Verwendung:** Ideal für E-Mail-Betreffzeilen-Tests oder Angebotsvariantenm
 
-### Verlauf teilen (Fork — type: 400)
+### Verlauf teilen (Fork, type: 400)
 - **Pfade:** 2 oder mehr parallele Pfade
 - **Verhalten:** Alle Pfade werden gleichzeitig durchlaufen
 - **Verwendung:** Wenn mehrere Aktionen parallel passieren sollen
@@ -199,7 +199,7 @@
 - **Verhalten:** Wenn das Ziel erreicht wird (z.B. Tag gesetzt), verlässt der Kontakt die Automation sofort
 - **Trigger für andere:** "Automationen-Ziel erreicht" (type: 146000) kann andere Automations starten
 
-## Bestehende Automations — Flow-Diagramme
+## Bestehende Automations: Flow-Diagramme
 
 ### Freebie-Funnel (2 Automations)
 
@@ -340,8 +340,8 @@ SYX.0 WILLKOMMENS-E-MAIL [A3Xe]
 | Aktion | Methode | URL | Body |
 |--------|---------|-----|------|
 | Automations-Liste | POST | /processes/ajax | `action=search&pageNum=0` |
-| Automation-Detail | GET | /processes/cockpit/edit/{hash}?xhr=1 | — |
+| Automation-Detail | GET | /processes/cockpit/edit/{hash}?xhr=1 | - |
 | Trigger-Auswahl | POST | /processes/ajax | `action=get_start_automation_edit` |
-| Action hinzufügen | Drag & Drop im UI | — | Kein direkter API-Endpoint |
-| Follow-Up-Detail | GET | /funnel/detail/f/{hash}?xhr=1 | — |
-| E-Mail-Detail | GET | /email-funnel/email/detail/e/{hash}?xhr=1 | — |
+| Action hinzufügen | Drag & Drop im UI | - | Kein direkter API-Endpoint |
+| Follow-Up-Detail | GET | /funnel/detail/f/{hash}?xhr=1 | - |
+| E-Mail-Detail | GET | /email-funnel/email/detail/e/{hash}?xhr=1 | - |

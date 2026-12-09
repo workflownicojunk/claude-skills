@@ -1,4 +1,4 @@
-# Circle Onboarding — Top 20 Quick Answers
+# Circle Onboarding: Top 20 Quick Answers
 
 Copy-Paste Antworten für die häufigsten Member-Fragen. Basierend auf Analyse von 60 Say-HELLO-Posts, 52 Welcome-Post-Kommentaren, 60 Connect-Posts und ~40 Support-E-Mails.
 
@@ -7,7 +7,7 @@ Copy-Paste Antworten für die häufigsten Member-Fragen. Basierend auf Analyse v
 ## 1. "Ich finde mich nicht zurecht / bin überfordert"
 Häufigkeit: SEHR HOCH (~35% aller Fragen)
 
-**Antwort:** Kein Stress! Starte mit dem CONNECT - Start Space (Seitenleiste links). Dort findest du Nicols Willkommensnachricht mit den wichtigsten Infos. Oben: Home (Feed), Courses, Events, Members, Leaderboard. Links: alle Spaces sortiert nach Gruppen. Arbeite dich Schritt für Schritt vor — es läuft dir nichts weg.
+**Antwort:** Kein Stress! Starte mit dem CONNECT - Start Space (Seitenleiste links). Dort findest du Nicols Willkommensnachricht mit den wichtigsten Infos. Oben: Home (Feed), Courses, Events, Members, Leaderboard. Links: alle Spaces sortiert nach Gruppen. Arbeite dich Schritt für Schritt vor: es läuft dir nichts weg.
 
 ---
 
@@ -28,7 +28,7 @@ Häufigkeit: HOCH
 ## 4. "Wo finde ich die Live-Videos / Aufzeichnungen?"
 Häufigkeit: HOCH
 
-**Antwort:** Aufzeichnungen findest du an zwei Stellen: (1) Events > Past — dort siehst du vergangene Events mit Aufzeichnung. (2) Video Library — in der Seitenleiste unter Ressourcen. Im Browser heisst der Button "Video", in der App "Watch recording".
+**Antwort:** Aufzeichnungen findest du an zwei Stellen: (1) Events > Past: dort siehst du vergangene Events mit Aufzeichnung. (2) Video Library: in der Seitenleiste unter Ressourcen. Im Browser heisst der Button "Video", in der App "Watch recording".
 
 ---
 
@@ -42,7 +42,7 @@ Häufigkeit: HOCH
 ## 6. "Was ist der Unterschied Connect vs. X.0 Coaching?"
 Häufigkeit: HOCH
 
-**Antwort:** Connect = Community-Mitgliedschaft (Live-Trainings Mo+Do, Community, Challenges, Ressourcen, Video Library). X.0 Coaching = 6-Wochen Intensivprogramm (X.0 Kurs mit 52 Lektionen, Live-Coaching Di 18:30, X.0 Chat). Connect-Mitglieder sehen keine X.0-Spaces und umgekehrt — das ist kein Fehler.
+**Antwort:** Connect = Community-Mitgliedschaft (Live-Trainings Mo+Do, Community, Challenges, Ressourcen, Video Library). X.0 Coaching = 6-Wochen Intensivprogramm (X.0 Kurs mit 52 Lektionen, Live-Coaching Di 18:30, X.0 Chat). Connect-Mitglieder sehen keine X.0-Spaces und umgekehrt: das ist kein Fehler.
 
 ---
 
@@ -63,21 +63,21 @@ Häufigkeit: MITTEL-HOCH
 ## 9. "Was passiert wenn ich das 6-Wochen-Programm nicht schaffe?"
 Häufigkeit: MITTEL-HOCH
 
-**Antwort:** Kein Stress! Alle Inhalte bleiben dir dauerhaft erhalten. Du kannst alles in deinem eigenen Tempo durcharbeiten. Viele Teilnehmerinnen brauchen länger — das ist völlig okay. Die Aufzeichnungen verschwinden nicht.
+**Antwort:** Kein Stress! Alle Inhalte bleiben dir dauerhaft erhalten. Du kannst alles in deinem eigenen Tempo durcharbeiten. Viele Teilnehmerinnen brauchen länger: das ist völlig okay. Die Aufzeichnungen verschwinden nicht.
 
 ---
 
 ## 10. "Ich kann mich nicht einloggen / Einladungslink geht nicht"
 Häufigkeit: HOCH (ca. 5-8 Emails/Monat)
 
-**Antwort:** (1) Gehe zu strongeryou.circle.so und nutze die E-Mail, mit der du bezahlt hast. (2) Du bekommst einen Einmal-Code per E-Mail (Spam prüfen! Absender: circle.so). (3) Falls der Einladungslink nicht geht: Links können ablaufen — schreibe an info@nicolstanzel.de für einen neuen.
+**Antwort:** (1) Gehe zu strongeryou.circle.so und nutze die E-Mail, mit der du bezahlt hast. (2) Du bekommst einen Einmal-Code per E-Mail (Spam prüfen! Absender: circle.so). (3) Falls der Einladungslink nicht geht: Links können ablaufen: schreibe an info@nicolstanzel.de für einen neuen.
 
 ---
 
 ## 11. "Warum kann ich bestimmte Links/Posts nicht öffnen?"
 Häufigkeit: MITTEL
 
-**Antwort:** Manche Bereiche sind nur für bestimmte Mitgliedschaften sichtbar. Wenn du z.B. einen Link zu einem X.0-Coaching-Post siehst, aber nur Connect hast, kannst du ihn nicht öffnen. Das ist kein technischer Fehler — der Bereich gehört zu einer anderen Mitgliedschaft.
+**Antwort:** Manche Bereiche sind nur für bestimmte Mitgliedschaften sichtbar. Wenn du z.B. einen Link zu einem X.0-Coaching-Post siehst, aber nur Connect hast, kannst du ihn nicht öffnen. Das ist kein technischer Fehler: der Bereich gehört zu einer anderen Mitgliedschaft.
 
 ---
 
@@ -91,7 +91,7 @@ Häufigkeit: MITTEL
 ## 13. "Wann/wie oft soll ich trainieren?"
 Häufigkeit: MITTEL
 
-**Antwort:** Starte mit EINEM festen Termin pro Woche (Montag oder Donnerstag 18 Uhr Live-Training) und halte ihn 3 Wochen ein. Danach kannst du steigern. Die Body Circles sind als Ergänzung gedacht — 15-20 Minuten, so oft du magst.
+**Antwort:** Starte mit EINEM festen Termin pro Woche (Montag oder Donnerstag 18 Uhr Live-Training) und halte ihn 3 Wochen ein. Danach kannst du steigern. Die Body Circles sind als Ergänzung gedacht: 15-20 Minuten, so oft du magst.
 
 ---
 
@@ -109,7 +109,7 @@ Häufigkeit: MITTEL
 
 ---
 
-## 16. "App vs. Browser — was soll ich nutzen?"
+## 16. "App vs. Browser: was soll ich nutzen?"
 Häufigkeit: MITTEL
 
 **Antwort:** Beides geht! Browser (Laptop) ist besser für Kurse und längere Sessions (du siehst die Sidebar mit allen Spaces). Die App ist praktisch für unterwegs und Push-Benachrichtigungen. Tipp: Videos heissen im Browser "Video", in der App "Watch recording".
@@ -123,7 +123,7 @@ Häufigkeit: MITTEL
 
 ---
 
-## 18. "Informationsflut — wo anfange?"
+## 18. "Informationsflut: wo anfange?"
 Häufigkeit: MITTEL
 
 **Antwort:** Drei Schritte reichen für den Start: (1) CONNECT - Start lesen, (2) Im Say HELLO Space vorstellen, (3) Profil ausfüllen. Alles andere kommt von alleine. Nichts muss sofort und schon gar nicht alles auf einmal!
@@ -133,7 +133,7 @@ Häufigkeit: MITTEL
 ## 19. "Wie nehme ich am Live-Event teil?"
 Häufigkeit: MITTEL
 
-**Antwort:** Gehe zu Events > wähle ein Event > klicke auf "RSVP". Zum Startzeitpunkt erscheint ein "Join live stream" Button direkt in Circle. Du bekommst KEINEN Extra-Link per E-Mail — alles passiert in der Community.
+**Antwort:** Gehe zu Events > wähle ein Event > klicke auf "RSVP". Zum Startzeitpunkt erscheint ein "Join live stream" Button direkt in Circle. Du bekommst KEINEN Extra-Link per E-Mail: alles passiert in der Community.
 
 ---
 

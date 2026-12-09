@@ -1,6 +1,6 @@
 # DATEV REST API (Hidden/Undocumented)
 
-These are internal APIs on webapps.datev.de discovered via browser traffic interception. They require an active SmartLogin session (QR code scan) — no API keys exist.
+These are internal APIs on webapps.datev.de discovered via browser traffic interception. They require an active SmartLogin session (QR code scan): no API keys exist.
 
 ## Authentication
 
@@ -17,7 +17,7 @@ https://webapps.datev.de/awre-fibu-gateway
 
 ## Endpoints
 
-### Kontoblatt (Account Ledger) — v2
+### Kontoblatt (Account Ledger): v2
 ```
 POST /api/v2/kontoblatt/clients/671912-20048/fiscal-years/{YYYY-MM-DD}/accounts/{account_number}
 ```
@@ -45,7 +45,7 @@ Response: Array of transaction objects.
 }
 ```
 
-### SuSa (Trial Balance) — v3
+### SuSa (Trial Balance): v3
 ```
 GET /api/v3/susa/clients/671912-20048/fiscal-years/{YYYY-MM-DD}/months/{month_1_to_12}
 ```

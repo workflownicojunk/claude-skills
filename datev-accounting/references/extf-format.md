@@ -64,7 +64,7 @@ Remaining fields (16-116): Generally empty for Stripe imports. Fill with semicol
 3. **Field separator:** Semicolon (;)
 4. **Decimal separator:** Comma (97,00)
 5. **Text quoting:** Double quotes for text fields containing special chars
-6. **Date format (Belegdatum):** DDMM — exactly 4 digits (0104 = January 4)
+6. **Date format (Belegdatum):** DDMM: exactly 4 digits (0104 = January 4)
 7. **Empty fields:** Just semicolons (no spaces)
 
 ## Complete Row Examples

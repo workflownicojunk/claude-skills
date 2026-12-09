@@ -93,7 +93,7 @@ Ab Mail 6+ steigen Opt-Outs auf 3-7%. Die besten Click Rates sind in Mail 1-3 de
 Die v2-Sequenz (nur an Webinar-Teilnehmer) zeigt 38-45% Open Rates vs. 24% bei Breitband. Empfehlung: Immer ein "warmes" Segment (Teilnehmer, Klicker, Öffner) separat ansprechen.
 
 ### 5. Content-Newsletter als Engagement-Tool
-Content NL 1 (Xmas Video): 30.1% Open, 3.5% Click — solide Performance. Content NL 2 (Sprachnachricht): 31.5% Open, 4.8% Click — persönlicher Content performt besser. Empfehlung: Mehr persönliche Content-Mails zwischen Sales-Kampagnen.
+Content NL 1 (Xmas Video): 30.1% Open, 3.5% Click: solide Performance. Content NL 2 (Sprachnachricht): 31.5% Open, 4.8% Click: persönlicher Content performt besser. Empfehlung: Mehr persönliche Content-Mails zwischen Sales-Kampagnen.
 
 ### 6. BodyGuide-Kampagnen haben Wachstumspotenzial
 Feb 26 Kampagne erreicht fast doppelt so viele Empfänger wie Nov 25 (14.600 vs. 7.700). Die Liste wächst. Open Rates bleiben stabil (~28-31%). Empfehlung: Monatliche BodyGuide-Kampagne etablieren.

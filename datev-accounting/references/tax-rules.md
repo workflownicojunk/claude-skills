@@ -1,4 +1,4 @@
-# German Umsatzsteuer (VAT) Rules — Lightness Fitness
+# German Umsatzsteuer (VAT) Rules: Lightness Fitness
 
 ## VAT Rates
 
@@ -46,13 +46,13 @@ Net Liability:
 | Q4 | ~112,950 EUR | ~22,886 EUR | ~7,883 EUR | ~15,003 EUR | 0 | ~15,003 EUR |
 | **Total** | **~313,252 EUR** | **~50,015 EUR** | **~13,277 EUR** | **~36,738 EUR** | **1,872 EUR** | **~34,866 EUR** |
 
-Section 13b (Stripe Ireland fees): 4,555 EUR — tax-neutral, not included in net liability.
+Section 13b (Stripe Ireland fees): 4,555 EUR: tax-neutral, not included in net liability.
 
 ## Revenue Account Classification Issue
 
 In 2025, two revenue accounts were used:
-- **8338 (7% VAT):** 854 transactions, 171,880 EUR — predominantly Jan-Apr
-- **8400 (19% VAT):** 1,407 transactions, 141,372 EUR — predominantly May-Dec
+- **8338 (7% VAT):** 854 transactions, 171,880 EUR: predominantly Jan-Apr
+- **8400 (19% VAT):** 1,407 transactions, 141,372 EUR: predominantly May-Dec
 
 Identical price points (97, 29.97, 27, 39 EUR) appear in both accounts, indicating a reclassification mid-year rather than different products. The StB needs to confirm whether to unify on 8400 (19%).
 

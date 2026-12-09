@@ -1,4 +1,4 @@
-# USt Liability 2025 — Lightness Fitness
+# USt Liability 2025: Lightness Fitness
 **Calculated:** 2026-02-22 | **Based on:** Stripe Supabase data (dajxbqfiugzigrnsoqau)
 
 ## Outstanding Tax Position
@@ -12,7 +12,7 @@
 | **Total 2025** | **~313,252 EUR** | **~36,738 EUR** | **1,872 EUR** | **~34,866 EUR** |
 
 Input Vorsteuer ~13,277 EUR already deducted in above.
-Section 13b (Stripe Ireland fees) ~4,555 EUR — tax-neutral (Steuer = Vorsteuer cancels out).
+Section 13b (Stripe Ireland fees) ~4,555 EUR: tax-neutral (Steuer = Vorsteuer cancels out).
 
 ## USt Calculation Method
 

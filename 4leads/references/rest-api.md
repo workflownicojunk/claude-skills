@@ -1,4 +1,4 @@
-# 4leads REST API — Vollständige Referenz
+# 4leads REST API: Vollständige Referenz
 
 **Base URL:** `https://api.4leads.net/v1`
 **Auth:** `Authorization: Bearer $FOURLEADS_API_KEY` (Format: `4l.xxx`)
@@ -20,7 +20,7 @@ Bei Fehler: `{"errors": {"input-error": "Meldung"}, "success": false}` oder `{"e
 
 ## 1. Contacts
 
-### GET /contacts — Liste alle Kontakte
+### GET /contacts: Liste alle Kontakte
 
 ```
 GET /contacts?pageSize=25&pageNum=0&searchString=&mode=&status=
@@ -72,7 +72,7 @@ GET /contacts?pageSize=25&pageNum=0&searchString=&mode=&status=
 
 ---
 
-### GET /contacts/{id} — Einzelner Kontakt
+### GET /contacts/{id}: Einzelner Kontakt
 
 ```
 GET /contacts/3524595
@@ -82,7 +82,7 @@ GET /contacts/3524595
 
 ---
 
-### POST /contacts — Kontakt erstellen / upsert
+### POST /contacts: Kontakt erstellen / upsert
 
 ```
 POST /contacts
@@ -98,7 +98,7 @@ Wenn E-Mail bereits existiert: **Update** (kein Fehler, kein 409). Gibt immer de
 
 ---
 
-### PUT /contacts/{id} — Kontakt aktualisieren
+### PUT /contacts/{id}: Kontakt aktualisieren
 
 ```
 PUT /contacts/3524595
@@ -109,7 +109,7 @@ Body: {"fname": "Neuname", "city": "Berlin"}
 
 ---
 
-### DELETE /contacts/{id} — Kontakt löschen
+### DELETE /contacts/{id}: Kontakt löschen
 
 ```
 DELETE /contacts/3524595
@@ -119,7 +119,7 @@ DELETE /contacts/3524595
 
 ---
 
-### POST /contacts/search — Kontakt per E-Mail suchen
+### POST /contacts/search: Kontakt per E-Mail suchen
 
 ```
 POST /contacts/search
@@ -133,7 +133,7 @@ Wenn nicht gefunden: `{"errors": {...}, "success": false}`
 
 ---
 
-### POST /contacts/{id}/opt-out — Kontakt abmelden
+### POST /contacts/{id}/opt-out: Kontakt abmelden
 
 ```
 POST /contacts/3524595/opt-out
@@ -147,7 +147,7 @@ Wenn nicht gefunden: HTTP 404, `success: false, message: "record not found"`
 
 ## 2. Contact Tags
 
-### GET /contacts/{id}/getTagList — Tags eines Kontakts
+### GET /contacts/{id}/getTagList: Tags eines Kontakts
 
 ```
 GET /contacts/3524595/getTagList
@@ -173,7 +173,7 @@ GET /contacts/3524595/getTagList
 
 ---
 
-### GET /contacts/{id}/getFieldList — Custom Fields eines Kontakts
+### GET /contacts/{id}/getFieldList: Custom Fields eines Kontakts
 
 ```
 GET /contacts/3524595/getFieldList
@@ -202,7 +202,7 @@ Wenn keine Custom Fields gesetzt: `{"data": [], ...}` (leeres Array)
 
 ---
 
-### POST /contacts/{id}/addTag — Einzelnen Tag hinzufügen
+### POST /contacts/{id}/addTag: Einzelnen Tag hinzufügen
 
 ```
 POST /contacts/3524595/addTag
@@ -216,7 +216,7 @@ Wenn tagId invalid: `{"errors": {"input-error": "no valid tagId Paramter"}, "suc
 
 ---
 
-### POST /contacts/{id}/addTagList — Mehrere Tags hinzufügen
+### POST /contacts/{id}/addTagList: Mehrere Tags hinzufügen
 
 ```
 POST /contacts/3524595/addTagList
@@ -228,7 +228,7 @@ Max. 20 Tags pro Call.
 
 ---
 
-### POST /contacts/{id}/removeTag — Einzelnen Tag entfernen
+### POST /contacts/{id}/removeTag: Einzelnen Tag entfernen
 
 ```
 POST /contacts/3524595/removeTag
@@ -239,7 +239,7 @@ Body: {"tagId": 42997}
 
 ---
 
-### POST /contacts/{id}/removeTagList — Mehrere Tags entfernen
+### POST /contacts/{id}/removeTagList: Mehrere Tags entfernen
 
 ```
 POST /contacts/3524595/removeTagList
@@ -252,7 +252,7 @@ Body: {"tagIds": [42997, 42824]}
 
 ## 3. Tags
 
-### GET /tags — Alle Tags
+### GET /tags: Alle Tags
 
 ```
 GET /tags?pageSize=25&pageNum=0&searchString=newsletter
@@ -272,7 +272,7 @@ GET /tags?pageSize=25&pageNum=0&searchString=newsletter
 
 ---
 
-### GET /tags/{id} — Einzelner Tag
+### GET /tags/{id}: Einzelner Tag
 
 ```
 GET /tags/42997
@@ -280,7 +280,7 @@ GET /tags/42997
 
 ---
 
-### POST /tags — Tag erstellen
+### POST /tags: Tag erstellen
 
 ```
 POST /tags
@@ -291,7 +291,7 @@ Body: {"name": "neuer-tag-name"}
 
 ---
 
-### PUT /tags/{id} — Tag umbenennen
+### PUT /tags/{id}: Tag umbenennen
 
 ```
 PUT /tags/42997
@@ -300,7 +300,7 @@ Body: {"name": "neuer-name"}
 
 ---
 
-### DELETE /tags/{id} — Tag löschen
+### DELETE /tags/{id}: Tag löschen
 
 ```
 DELETE /tags/42997
@@ -310,7 +310,7 @@ DELETE /tags/42997
 
 ## 4. GlobalFields (Custom Contact Fields)
 
-### GET /globalFields — Alle Custom Fields
+### GET /globalFields: Alle Custom Fields
 
 ```
 GET /globalFields?pageSize=25&pageNum=0&searchString=connect
@@ -337,7 +337,7 @@ GET /globalFields?pageSize=25&pageNum=0&searchString=connect
 
 ---
 
-### POST /globalFields — Custom Field erstellen
+### POST /globalFields: Custom Field erstellen
 
 ```
 POST /globalFields
@@ -351,7 +351,7 @@ Body: {
 
 ---
 
-### PUT /globalFields/{id} — Custom Field aktualisieren
+### PUT /globalFields/{id}: Custom Field aktualisieren
 
 ```
 PUT /globalFields/15306
@@ -368,7 +368,7 @@ DELETE /globalFields/15306
 
 ---
 
-### GET /globalFields/{id}/getValue — Wert eines Felds für Kontakt lesen
+### GET /globalFields/{id}/getValue: Wert eines Felds für Kontakt lesen
 
 ```
 GET /globalFields/15306/getValue?contactId=3524595
@@ -379,7 +379,7 @@ Wenn kein Wert gesetzt: `{"data": {"value": ""}, ...}`
 
 ---
 
-### POST /globalFields/{id}/setValue — Wert setzen
+### POST /globalFields/{id}/setValue: Wert setzen
 
 ```
 POST /globalFields/15306/setValue
@@ -396,7 +396,7 @@ Wenn contactId nicht gefunden: `{"errors": [], "success": false, "message": "rec
 
 ---
 
-### POST /globalFields/setFieldList — Mehrere Felder auf einmal setzen
+### POST /globalFields/setFieldList: Mehrere Felder auf einmal setzen
 
 ```
 POST /globalFields/setFieldList
@@ -428,7 +428,7 @@ Max. 20 Felder pro Call.
 
 > HINWEIS: "Campaigns" in der API = Follow-Up Funnels in der 4leads-UI, NICHT die Newsletter-Kampagnen.
 
-### GET /campaigns — Alle Campaigns
+### GET /campaigns: Alle Campaigns
 
 ```
 GET /campaigns?pageSize=25&pageNum=0&searchString=&mode=
@@ -466,7 +466,7 @@ GET /campaigns?pageSize=25&pageNum=0&searchString=&mode=
 
 ---
 
-### GET /campaigns/{id} — Einzelne Campaign
+### GET /campaigns/{id}: Einzelne Campaign
 
 ```
 GET /campaigns/46382
@@ -482,7 +482,7 @@ DELETE /campaigns/46382
 
 ---
 
-### POST /campaigns/{id}/start — Kontakt in Campaign einschreiben
+### POST /campaigns/{id}/start: Kontakt in Campaign einschreiben
 
 ```
 POST /campaigns/46382/start
@@ -494,7 +494,7 @@ Wenn contactId-Parameter fehlt/invalid: `{"errors": {"input-error": "no valid co
 
 ---
 
-### POST /campaigns/{id}/stop — Kontakt aus Campaign austragen
+### POST /campaigns/{id}/stop: Kontakt aus Campaign austragen
 
 ```
 POST /campaigns/46382/stop
@@ -507,7 +507,7 @@ Body: {"contactId": 3524595}
 
 ## 6. Opt-In Cases
 
-### GET /opt-in-cases — Alle Opt-In-Kategorien
+### GET /opt-in-cases: Alle Opt-In-Kategorien
 
 ```
 GET /opt-in-cases?pageSize=25&pageNum=0
@@ -536,7 +536,7 @@ GET /opt-in-cases?pageSize=25&pageNum=0
 
 ---
 
-### POST /opt-in-cases/{id}/grant — Opt-In gewähren
+### POST /opt-in-cases/{id}/grant: Opt-In gewähren
 
 ```
 POST /opt-in-cases/39171/grant
@@ -548,7 +548,7 @@ Wenn contactId fehlt: `{"errors": {"input-error": "mandatory field missing"}, "s
 
 ---
 
-### POST /opt-in-cases/{id}/revoke — Opt-In widerrufen
+### POST /opt-in-cases/{id}/revoke: Opt-In widerrufen
 
 ```
 POST /opt-in-cases/39171/revoke
@@ -561,7 +561,7 @@ Body: {"contactId": 3524595, "ip": "1.2.3.4"}  // ip optional
 
 ## 7. Opt-Ins (Double Opt-In E-Mails)
 
-### GET /opt-ins — Alle DOI-E-Mails
+### GET /opt-ins: Alle DOI-E-Mails
 
 ```
 GET /opt-ins?pageSize=25&pageNum=0&mode=&searchString=
@@ -573,7 +573,7 @@ GET /opt-ins?pageSize=25&pageNum=0&mode=&searchString=
 
 ### DELETE /opt-ins/{id}
 
-### POST /opt-ins/{id}/send — DOI-E-Mail senden
+### POST /opt-ins/{id}/send: DOI-E-Mail senden
 
 ```
 POST /opt-ins/123/send
@@ -586,12 +586,12 @@ Body: {"contactId": 3524595, "redo": 0}  // redo optional, 1=nochmal senden
 
 > HINWEIS: Storage-Endpunkte sind leer / nicht genutzt im Lightness-Fitness-Account. Wahrscheinlich ein älteres Feature, ersetzt durch GlobalFields.
 
-### GET /storage — Alle Storage Fields
-### POST /storage — Storage Field erstellen
-### PUT /storage/{id} — Aktualisieren
-### DELETE /storage/{id} — Löschen
-### GET /storage-values — Alle Werte
-### POST /storage-values — Werte setzen
+### GET /storage: Alle Storage Fields
+### POST /storage: Storage Field erstellen
+### PUT /storage/{id}: Aktualisieren
+### DELETE /storage/{id}: Löschen
+### GET /storage-values: Alle Werte
+### POST /storage-values: Werte setzen
 
 ```
 POST /storage-values

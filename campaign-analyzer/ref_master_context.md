@@ -1,4 +1,4 @@
-# Marketing Agent — Vollständiger Kontext
+# Marketing Agent: Vollständiger Kontext
 
 **Stand:** 2026-02-22
 **Datenquellen:** 84 E-Mails, 47 Newsletter-Stats, 11 Automations, 5 Funnels
@@ -26,13 +26,13 @@ Nicol Stanzel, 53, Fitness Coach und Community Builder.
 ## Meine Kampagnen-Typen
 
 ### Aktive Kampagnen (aus E-Mail-Daten)
-1. **Webinar-Einladungen** (8 Mails, 10 Tage vor Event) — 10.000+ Empfänger
-2. **Post-Webinar Follow-Up** (7+ Mails, 7 Tage nach Event) — 8.000-13.500 Empfänger
-3. **Post-Webinar v2** (Warm-Segment, 7 Mails) — 2.200-2.450 Empfänger
-4. **BodyGuide-Kampagnen** (3 Mails, monatlich) — 7.000-14.600 Empfänger
-5. **Content-Newsletter** (unregelmäßig) — 10.000-11.100 Empfänger
-6. **Connect-Mails** (kleine, gezielte Sendungen) — 35-65 Empfänger
-7. **Freebie Welcome + Tripwire** (automatisch) — pro Neuanmeldung
+1. **Webinar-Einladungen** (8 Mails, 10 Tage vor Event): 10.000+ Empfänger
+2. **Post-Webinar Follow-Up** (7+ Mails, 7 Tage nach Event): 8.000-13.500 Empfänger
+3. **Post-Webinar v2** (Warm-Segment, 7 Mails): 2.200-2.450 Empfänger
+4. **BodyGuide-Kampagnen** (3 Mails, monatlich): 7.000-14.600 Empfänger
+5. **Content-Newsletter** (unregelmäßig): 10.000-11.100 Empfänger
+6. **Connect-Mails** (kleine, gezielte Sendungen): 35-65 Empfänger
+7. **Freebie Welcome + Tripwire** (automatisch): pro Neuanmeldung
 
 ### Versandrhythmus
 - Während Launch-Phasen: Täglich (manchmal 2x)

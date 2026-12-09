@@ -1,4 +1,4 @@
-# GTD — Backlog Management
+# GTD: Backlog Management
 
 ## Backlog Triage (wöchentlich, max. 20 Min.)
 

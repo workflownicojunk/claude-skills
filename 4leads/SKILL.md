@@ -13,7 +13,7 @@ description: >
   newsletter konfigurieren, broadcast, mailing.
 ---
 
-# 4leads CRM — Unified System Reference
+# 4leads CRM: Unified System Reference
 
 Complete reference for the 4leads CRM system of Lightness Fitness / StrongerYou.
 Covers emails, automations, contacts, tags, forms, custom fields, and integrations.
@@ -142,13 +142,13 @@ Created in the Automation Builder at `/processes/cockpit/edit/{hash}`.
 | lxnQ | Manuell Step 2 | Webhook | Aktiv |
 | 5ZlK | Manuell Step 1 | Tag: Webinarreg. manuell | Aktiv |
 | A3Xe | SYX.0 Willkommens-E-Mail | Tag: SYX.0 gekauft | Aktiv |
-| g5lE | Evergreen Funnel - Webinar Automation | — | Bearbeitung |
-| ejMX | Evergreen Funnel - Freebie Start | — | Bearbeitung |
-| 1o4o | LOESCHEN - Evergreen Funnel - Freebie Start | — | Bearbeitung |
-| 5ZeG | Evergreen Funnel - Follow-Up (2-2) | — | Bearbeitung |
-| rL52 | Evergreen Funnel - Follow-Up (1-2) | — | Bearbeitung |
+| g5lE | Evergreen Funnel - Webinar Automation | - | Bearbeitung |
+| ejMX | Evergreen Funnel - Freebie Start | - | Bearbeitung |
+| 1o4o | LOESCHEN - Evergreen Funnel - Freebie Start | - | Bearbeitung |
+| 5ZeG | Evergreen Funnel - Follow-Up (2-2) | - | Bearbeitung |
+| rL52 | Evergreen Funnel - Follow-Up (1-2) | - | Bearbeitung |
 
-### Connect BodyGuide Automation (jdkm) — Deep Dive
+### Connect BodyGuide Automation (jdkm): Deep Dive
 
 This automation was the source of the placeholder bug fixed on 2026-03-07:
 
@@ -333,9 +333,9 @@ Connect-Kauf → Automation 5ZeG (FU BAMb stoppen)
 ```
 
 **Vollständige Funnel-Doku:** `~/Desktop/Project/marketing-funnel/`
-- `README.md` — Architektur-Übersicht
-- `automationen/alle-automationen.md` — Alle 16 Automationen mit Steps
-- `follow-ups/alle-follow-ups.md` — Alle 11 Follow-Ups mit E-Mail-Sequenzen
+- `README.md`: Architektur-Übersicht
+- `automationen/alle-automationen.md`: Alle 16 Automationen mit Steps
+- `follow-ups/alle-follow-ups.md`: Alle 11 Follow-Ups mit E-Mail-Sequenzen
 
 ## Reference Files
 
@@ -354,4 +354,4 @@ Connect-Kauf → Automation 5ZeG (FU BAMb stoppen)
 | `references/forms-map.md` | 4 forms with details, hashes, triggers | When working with forms |
 | `references/airtable-integration.md` | 5 recommended tables, webhook patterns, n8n workflows | When planning Airtable integration |
 | `references/newsletter-sop.md` | Step-by-step SOP for creating segmented newsletter campaigns | When creating newsletters with playwright-cli |
-| `references/rest-api.md` | Vollständige REST API Referenz: alle 35 Endpoints mit Parametern, Request/Response-Schemas, Gotchas, Python-Schnellstart | Bei JEDER REST API Arbeit — Pflichtlektüre |
+| `references/rest-api.md` | Vollständige REST API Referenz: alle 35 Endpoints mit Parametern, Request/Response-Schemas, Gotchas, Python-Schnellstart | Bei JEDER REST API Arbeit: Pflichtlektüre |

@@ -3,10 +3,10 @@
 
 ## File Format Rules
 
-1. **Encoding:** Windows-1252 (cp1252) — NOT UTF-8!
+1. **Encoding:** Windows-1252 (cp1252): NOT UTF-8!
 2. **Line separator:** CRLF (`\r\n`)
 3. **Field separator:** Semicolon (`;`)
-4. **Decimal separator:** Comma (`,`) — `97,00` not `97.00`
+4. **Decimal separator:** Comma (`,`): `97,00` not `97.00`
 5. **String quoting:** Double quotes for text fields
 
 ## Structure
@@ -83,10 +83,10 @@ Including them causes double-booking: 1360→1800 appears twice.
 
 | Code | Meaning | Use Case |
 |---|---|---|
-| (empty) | Automatikkonto | Standard for 8400, 4970, 8338 — DATEV auto-calculates VAT |
+| (empty) | Automatikkonto | Standard for 8400, 4970, 8338: DATEV auto-calculates VAT |
 | A | Automatik | StB uses for debitor collective bookings |
 | 3 | §13b UStG | Reverse charge (Stripe Ireland, InnoNature) |
-| 9 | **FORBIDDEN** | Wrong for these booking types — never use! |
+| 9 | **FORBIDDEN** | Wrong for these booking types: never use! |
 
 ## Date Format
 

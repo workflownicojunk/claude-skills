@@ -1,4 +1,4 @@
-# 4leads Formulare — Übersicht
+# 4leads Formulare: Übersicht
 Stand: 2026-02-22 | 4 Formulare (alle aktiv)
 
 ## Alle Formulare
@@ -41,7 +41,7 @@ Stand: 2026-02-22 | 4 Formulare (alle aktiv)
 - **Trigger für:** Automation "Webinarkampagne Webinarjam" (Hash NPMa)
 
 ### 4. StrongerYou Launch Workshop (ogXk)
-- **Typ:** Einfaches Formular (LEGACY — kaum genutzt)
+- **Typ:** Einfaches Formular (LEGACY: kaum genutzt)
 - **Opt-in:** Single Opt-in
 - **Felder:** Name (required), E-Mail (required)
 - **Tag hinzugefügt:** keiner
@@ -51,9 +51,9 @@ Stand: 2026-02-22 | 4 Formulare (alle aktiv)
 
 ## Erkenntnisse
 
-1. **Haupteinstieg ist die 7-Tage-Challenge** — 6.175 neue Kontakte, einziges Formular mit Tag-Zuweisung
-2. **Webinarjam dominiert** — 6.730 Ersterfassungen vs. 980 bei Everwebinar
-3. **Legacy-Formular kann archiviert werden** — "StrongerYou Launch Workshop" hat nur 34 Ersterfassungen
-4. **Nur 2 Felder überall** — Name + E-Mail (Everwebinar zusätzlich Terminwahl)
-5. **Alle Single Opt-in** — kein Double Opt-in verwendet
+1. **Haupteinstieg ist die 7-Tage-Challenge**: 6.175 neue Kontakte, einziges Formular mit Tag-Zuweisung
+2. **Webinarjam dominiert**: 6.730 Ersterfassungen vs. 980 bei Everwebinar
+3. **Legacy-Formular kann archiviert werden**: "StrongerYou Launch Workshop" hat nur 34 Ersterfassungen
+4. **Nur 2 Felder überall**: Name + E-Mail (Everwebinar zusätzlich Terminwahl)
+5. **Alle Single Opt-in**: kein Double Opt-in verwendet
 6. **Fehlend:** Kein eigenes Formular für BodyGuide-Käufer oder SY Connect
