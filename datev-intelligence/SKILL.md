@@ -1,7 +1,7 @@
 ---
 name: datev-intelligence
 description: >
-  REFERENCE ONLY — loaded by datev-accounting as context. Contains Mandant
+  REFERENCE ONLY: loaded by datev-accounting as context. Contains Mandant
   671912-20048 account balances, 2025 annual summary, and discovered DATEV REST
   API endpoints. Do NOT trigger this skill directly. Use datev-accounting for all
   DATEV tasks including EXTF imports, VAT calculation, reconciliation, and portal queries.
@@ -22,7 +22,7 @@ user-invocable: false
 
 ### Business Context
 - **Mandant:** 671912-20048 | **Berater:** 671912
-- **StB:** Andreas Möller (Andi) — admin@steuerberater-amoeller.de — 06655/9172414
+- **StB:** Andreas Möller (Andi), admin@steuerberater-amoeller.de, 06655/9172414
 - **Fiscal Year:** Calendar year (Jan 1 – Dec 31)
 - **Chart of Accounts:** SKR03
 - **Stripe Account:** acct_1Qgvx6GKl7aVHCCr (project: dajxbqfiugzigrnsoqau, schema: stripe.*)
@@ -56,11 +56,11 @@ Auth: Session cookies (SmartLogin QR scan required)
 # Account 70156 → /accounts/701560000
 ```
 
-### EXTF CSV Format (v700) — Key Rules
+### EXTF CSV Format (v700): Key Rules
 
 1. Header line: `"EXTF";700;21;"Buchungsstapel";12;...;671912;20048;20250101;4;...`
 2. Encoding: **Windows-1252** (not UTF-8!)
-3. Decimal separator: **comma** (97,00 — not 97.00)
+3. Decimal separator: **comma** (97,00, not 97.00)
 4. Date format: **DDMM** (0104 = January 4th)
 5. Leave BU-Schlüssel empty for Automatikkonten (8400, 4970)
 6. DO NOT include payout rows (already in DATEV via bank feed)
@@ -129,11 +129,11 @@ See `ref_ust_liability.md` for complete 2025 quarterly breakdown.
 
 ## Reference Files
 
-- `ref_extf_spec.md` — Complete EXTF v700 column specification
-- `ref_kontenplan.md` — Full SKR03 account list with 2025 transaction totals
-- `ref_ust_liability.md` — 2025 quarterly USt breakdown
-- `ref_api_endpoints.md` — All discovered DATEV API endpoints
-- `ref_2025_annual_summary.json` — Machine-readable year-end data
+- `ref_extf_spec.md`: Complete EXTF v700 column specification
+- `ref_kontenplan.md`: Full SKR03 account list with 2025 transaction totals
+- `ref_ust_liability.md`: 2025 quarterly USt breakdown
+- `ref_api_endpoints.md`: All discovered DATEV API endpoints
+- `ref_2025_annual_summary.json`: Machine-readable year-end data
 
 ## Self-Improvement Protocol
 

@@ -3,7 +3,7 @@ name: gtd
 description: Use when user asks "Was steht heute an?", "Aufgaben priorisieren", "Backlog triage", "ClickUp Tasks", "GTD", "Was machen wir heute?", "Welche Aufgaben sind offen?", "Backlog leeren", or any session planning involving task management. Also use when parking new tasks during a session to prevent scope creep.
 ---
 
-# GTD — Getting Things Done (StrongerYou Workspace)
+# GTD: Getting Things Done (StrongerYou Workspace)
 
 Task management für das Lightness Fitness BOS. Integriert ClickUp MCP, `.claude/plans/backlog.md`, und die Session-Governance-Regel (1 Task pro Session).
 

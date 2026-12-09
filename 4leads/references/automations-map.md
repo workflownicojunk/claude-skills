@@ -7,7 +7,7 @@
 
 ### Freebie / Tripwire Funnel (2 Automations)
 
-#### Freebie x TW (1-2) [mBJ5] — Aktiv
+#### Freebie x TW (1-2) [mBJ5]: Aktiv
 - **Trigger:** Eintragung in Formular "Lead: 7-Tage-Challenge"
 - **Ziel:** Freebie ausliefern, nach 1 Stunde Tripwire-Funnel starten
 - **Steps:**
@@ -20,7 +20,7 @@
 - **Tags:** -
 - **Verknüpft mit:** Follow-Up xNNV, E-Mail AjRd
 
-#### Freebie x TW (2-2) [8VlR] — Aktiv
+#### Freebie x TW (2-2) [8VlR]: Aktiv
 - **Trigger:** Tag "TW_Happy Body Training_gekauft" hinzugefügt
 - **Ziel:** Tripwire-Funnel stoppen wenn Kauf erfolgt, Welcome senden
 - **Steps:**
@@ -32,7 +32,7 @@
 
 ### Webinar-Registrierung (5 Automations)
 
-#### SY3.0 Webinarkampagne Webinarjam [NPMa] — Aktiv
+#### SY3.0 Webinarkampagne Webinarjam [NPMa]: Aktiv
 - **Trigger:** Eintragung in Formular "StrongerYou 3.0 Launch Workshop Webinarjam"
 - **Ziel:** Registrierung bestätigen, Tags setzen, Follow-Up starten
 - **Steps:**
@@ -43,7 +43,7 @@
 - **Tags:** StrongerYou zum Webinar registriert WT
 - **Verknüpft mit:** Follow-Up AMMQ, E-Mail xLnm
 
-#### SY3.0 Webinarkampagne Everwebinar [Zxog] — Aktiv
+#### SY3.0 Webinarkampagne Everwebinar [Zxog]: Aktiv
 - **Trigger:** Eintragung in Formular "StrongerYou 3.0 Launch Workshop 2 Everwebinar"
 - **Ziel:** Registrierung bestätigen, Tags setzen, Follow-Up starten
 - **Steps:**
@@ -54,7 +54,7 @@
 - **Tags:** SY3.0 zum Workshop registriert, SY3.0 Registrierung Everwebinar
 - **Verknüpft mit:** Follow-Up mJJq, E-Mail OAOl
 
-#### SY3.0 Webinarkampagne (Legacy) [4G3g] — Aktiv
+#### SY3.0 Webinarkampagne (Legacy) [4G3g]: Aktiv
 - **Trigger:** Eintragung in Formular "StrongerYou Launch Workshop"
 - **Ziel:** Älterer Registrierungs-Flow
 - **Steps:**
@@ -63,21 +63,21 @@
   3. Follow-Up "StrongerYou Launch Follow Up" starten
 - **Verknüpft mit:** Follow-Up W6EN, E-Mail eAqk
 
-#### SY3.0 Direktregistrierungen Webinarjam [qlJ7] — Aktiv
+#### SY3.0 Direktregistrierungen Webinarjam [qlJ7]: Aktiv
 - **Trigger:** Webhook (von Webinarjam)
 - **Ziel:** Direktregistrierungen taggen
 - **Steps:**
   1. Tags hinzufügen: "StrongerYou zum Webinar registriert"
 - **Tags:** StrongerYou zum Webinar registriert
 
-#### Webinarragistrierung Manuell Step 1 [5ZlK] — Aktiv
+#### Webinarragistrierung Manuell Step 1 [5ZlK]: Aktiv
 - **Trigger:** Tag "Webinarregistrierung manuell" hinzugefügt
 - **Ziel:** Manueller Start für Webinar-Registrierung
 - **Steps:** 1 Action (Details hidden)
 
 ### Webinar-Teilnahme (1 Automation)
 
-#### SY 3.0 Webinar Teilnahme [1oBA] — Aktiv
+#### SY 3.0 Webinar Teilnahme [1oBA]: Aktiv
 - **Trigger:** Webhook (von Webinarjam)
 - **Ziel:** Teilnahme tracken
 - **Steps:**
@@ -86,7 +86,7 @@
 
 ### Webinar-Nachbereitung (1 Automation)
 
-#### Webinarregistrierung Manuell Step 2 [lxnQ] — Aktiv
+#### Webinarregistrierung Manuell Step 2 [lxnQ]: Aktiv
 - **Trigger:** Webhook
 - **Ziel:** Webinarraum-URL setzen und Follow-Up starten
 - **Steps:**
@@ -96,7 +96,7 @@
 
 ### Post-Kauf (1 Automation)
 
-#### StrongerYou X.0 - Willkommens-E-Mail bei Kauf [A3Xe] — Aktiv
+#### StrongerYou X.0 - Willkommens-E-Mail bei Kauf [A3Xe]: Aktiv
 - **Trigger:** Tag "SYX.0 gekauft" hinzugefügt
 - **Ziel:** Willkommens-E-Mail nach Kauf senden
 - **Steps:**
@@ -106,7 +106,7 @@
 
 ### Draft (1 Automation)
 
-#### Test [rL52] — Bearbeitung
+#### Test [rL52]: Bearbeitung
 - Leere Test-Automation ohne Trigger
 
 ## Verknüpfte Follow-Up Funnels
@@ -133,14 +133,14 @@
 ## Lücken und Empfehlungen
 
 ### Fehlende Automations (kritisch)
-1. **Kein Re-Engagement Flow** — Inaktive Kontakte werden nicht reaktiviert
-2. **Kein Post-Kauf Onboarding für BodyGuide** — 97-E-Mail nur für SYX.0, nicht für BodyGuide
-3. **Keine Churn-Prevention** — Wenn Kontakte abspringen, passiert nichts
-4. **Keine Geburtstags-Automation** — Obwohl Trigger verfügbar
-5. **Kein Post-Webinar Sales Funnel als Automation** — Nur als Follow-Up, nicht als intelligente Automation mit Conditions
+1. **Kein Re-Engagement Flow**: Inaktive Kontakte werden nicht reaktiviert
+2. **Kein Post-Kauf Onboarding für BodyGuide**: 97-E-Mail nur für SYX.0, nicht für BodyGuide
+3. **Keine Churn-Prevention**: Wenn Kontakte abspringen, passiert nichts
+4. **Keine Geburtstags-Automation**: Obwohl Trigger verfügbar
+5. **Kein Post-Webinar Sales Funnel als Automation**: Nur als Follow-Up, nicht als intelligente Automation mit Conditions
 
 ### Fehlende Automations (nice-to-have)
-6. **Keine Upsell-Automation** — BodyGuide-Käufer werden nicht automatisch auf SY gelenkt
-7. **Kein Feedback-Request** — Nach Kauf/Programm kein automatischer Feedback-Request
-8. **Keine Win-Back Sequenz** — Ehemalige Mitglieder werden nicht angesprochen
-9. **Kein Webhook zu n8n/Make** — Keine der Automations nutzt externe Webhooks für CRM-Sync
+6. **Keine Upsell-Automation**: BodyGuide-Käufer werden nicht automatisch auf SY gelenkt
+7. **Kein Feedback-Request**: Nach Kauf/Programm kein automatischer Feedback-Request
+8. **Keine Win-Back Sequenz**: Ehemalige Mitglieder werden nicht angesprochen
+9. **Kein Webhook zu n8n/Make**: Keine der Automations nutzt externe Webhooks für CRM-Sync

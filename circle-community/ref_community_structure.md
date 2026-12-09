@@ -1,4 +1,4 @@
-# Circle Community Structure — Spaces, Courses, Events
+# Circle Community Structure: Spaces, Courses, Events
 
 Stand: Februar 2026 | ~960 Mitglieder | URL: https://strongeryou.circle.so
 
@@ -17,7 +17,7 @@ Stand: Februar 2026 | ~960 Mitglieder | URL: https://strongeryou.circle.so
 | Space | Typ | Zugang | Zweck |
 |-------|-----|--------|-------|
 | What's new? | Post | Alle | Ankündigungen von Nicol |
-| Connect | Post | Connect + X.0 | Hauptfeed — Diskussionen, Fragen, Motivation |
+| Connect | Post | Connect + X.0 | Hauptfeed: Diskussionen, Fragen, Motivation |
 | Events | Event | Alle | Live-Trainings und Coaching-Calls |
 | Erfolge | Post | Alle | Before/After, Fortschrittsfotos, Meilensteine |
 | Rezepte Community | Post | Alle | IF-freundliche Rezeptideen von Mitgliedern |

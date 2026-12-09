@@ -3,7 +3,7 @@
 **Stand:** 2026-02-22
 **Basis:** Analyse der 11 bestehenden Automations, 47 Kampagnen-Stats, Customer Journey Gaps
 
-## Priorität 1 — Sofortiger ROI
+## Priorität 1: Sofortiger ROI
 
 ### Automation: BodyGuide Post-Kauf Onboarding
 - **Trigger:** Tag "BG_97EUR_gekauft" hinzugefügt (data-type: 11000)
@@ -21,14 +21,14 @@
 - **Erwarteter Impact:** 5-10% Upsell auf SY = ~14-28 neue Coaching-Kunden
 
 ### Automation: Re-Engagement Sequenz
-- **Trigger:** Datums-Intervall (data-type: 16300) — 60 Tage keine E-Mail geöffnet
+- **Trigger:** Datums-Intervall (data-type: 16300): 60 Tage keine E-Mail geöffnet
 - **Ziel:** Inaktive Kontakte reaktivieren oder Liste bereinigen
 - **Steps:**
   1. E-Mail: "Bist du noch dabei?" (persönlich, direkt von Nicol)
   2. Warte 3 Tage
   3. Bedingung: Hat geöffnet?
   4. Falls ja: Tag "reaktiviert" setzen, zurück in reguläre Liste
-  5. Falls nein: E-Mail "Letzte Chance — exklusives Angebot" (mit kleinem Incentive)
+  5. Falls nein: E-Mail "Letzte Chance: exklusives Angebot" (mit kleinem Incentive)
   6. Warte 5 Tage
   7. Bedingung: Hat geöffnet?
   8. Falls nein: Tag "inaktiv" setzen, aus Newsletter-Sendungen entfernen
@@ -41,16 +41,16 @@
 - **Steps:**
   1. Warte 2 Stunden nach Webinar-Ende
   2. Bedingung: Hat Tag "Webinar teilgenommen"?
-  3. Falls nein: E-Mail "Du hast es verpasst — hier ist die Aufzeichnung"
+  3. Falls nein: E-Mail "Du hast es verpasst: hier ist die Aufzeichnung"
   4. Warte 1 Tag
   5. E-Mail: "Die 3 wichtigsten Erkenntnisse aus dem Workshop"
   6. Warte 2 Tage
   7. Bedingung: Hat Aufzeichnung geklickt?
   8. Falls ja: In normale Post-Webinar-Sequenz einfügen
-- **Warum jetzt:** 3.021 von 5.274 Registrierten kommen nicht zum Webinar. Aufzeichnungs-Mails zeigen 48-65% Open Rates — sehr hohe Engagement-Bereitschaft.
+- **Warum jetzt:** 3.021 von 5.274 Registrierten kommen nicht zum Webinar. Aufzeichnungs-Mails zeigen 48-65% Open Rates: sehr hohe Engagement-Bereitschaft.
 - **Erwarteter Impact:** 20-30% der No-Shows sehen Aufzeichnung, davon 5-10% kaufen
 
-## Priorität 2 — Mittelfristiger ROI
+## Priorität 2: Mittelfristiger ROI
 
 ### Automation: Upsell Tripwire -> BodyGuide
 - **Trigger:** Tag "TW_Happy Body Training_gekauft" + 14 Tage warten
@@ -58,7 +58,7 @@
 - **Steps:**
   1. Warte 14 Tage (Training abgeschlossen)
   2. Bedingung: Hat BG bereits?
-  3. Falls nein: E-Mail "Du hast das Training gerockt — bereit für deinen persönlichen Plan?"
+  3. Falls nein: E-Mail "Du hast das Training gerockt: bereit für deinen persönlichen Plan?"
   4. Warte 3 Tage
   5. E-Mail: "Dein Angebot: BodyGuide mit 10 EUR Rabatt" (Coupon)
 - **Warum jetzt:** 445 TW-Käufer sind warme Leads. Upsell-Pfad fehlt komplett.
@@ -69,12 +69,12 @@
 - **Ziel:** Strukturiertes 6-Wochen Onboarding statt nur 1 Willkommens-Mail
 - **Steps:**
   1. Willkommens-E-Mail (existiert bereits)
-  2. Tag 1: "So startest du — Dein Onboarding-Call"
-  3. Woche 1: "Deine erste Woche — Einfindungsphase"
-  4. Woche 2: "Themencall 1 — Schlaf, Stress, Energiekiller"
-  5. Woche 3: "Themencall 2 — Essen ohne Verbote"
+  2. Tag 1: "So startest du: Dein Onboarding-Call"
+  3. Woche 1: "Deine erste Woche: Einfindungsphase"
+  4. Woche 2: "Themencall 1: Schlaf, Stress, Energiekiller"
+  5. Woche 3: "Themencall 2: Essen ohne Verbote"
   6. Woche 4: "Halbzeit! Wie läuft's?"
-  7. Woche 5: "Themencall 3 — Training"
+  7. Woche 5: "Themencall 3: Training"
   8. Woche 6: "Geschafft! Nächste Schritte"
 - **Warum jetzt:** 272 SYX.0 Käufer bekommen nur 1 Mail. Retention-Risiko.
 - **Erwarteter Impact:** Bessere Kundenbindung, weniger Support-Anfragen, mehr Testimonials
@@ -88,7 +88,7 @@
 - **Warum jetzt:** Trigger existiert in 4leads, wird nicht genutzt. Minimal-Aufwand.
 - **Erwarteter Impact:** Hohe Open Rates (>50%), Marken-Loyalität
 
-## Priorität 3 — Nice-to-have
+## Priorität 3: Nice-to-have
 
 ### Automation: Testimonial-Request
 - **Trigger:** 30 Tage nach Kauf (SYX.0 oder BodyGuide)
@@ -105,7 +105,7 @@
   1. Warte 30 Tage
   2. E-Mail: "Wir vermissen dich" (persönlich, nicht sales-y)
   3. Warte 14 Tage
-  4. E-Mail: "Komm zurück — mit Sonderkonditionen"
+  4. E-Mail: "Komm zurück: mit Sonderkonditionen"
 
 ### Automation: Content-Engagement Tracking
 - **Trigger:** Smartlink geklickt (data-type: 160000) in Content-Mails

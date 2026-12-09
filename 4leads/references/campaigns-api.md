@@ -16,7 +16,7 @@
 | `user_login` | Session identifier (long hash) |
 | `user` | User session token |
 
-**Session Keepalive:** `GET /heartbeat?xhr=1` — call every <20 minutes to prevent timeout.
+**Session Keepalive:** `GET /heartbeat?xhr=1`: call every <20 minutes to prevent timeout.
 
 **Important:** This is NOT the official 4leads REST API (`api.4leads.net/v1` with `4L.` Bearer token). This documents the internal web application endpoints.
 
@@ -41,7 +41,7 @@ Appending `?xhr=1` to any page URL returns JSON instead of HTML:
 }
 ```
 
-The `htmlReplaces` object contains CSS selectors as keys and HTML fragments as values — this is how 4leads does client-side rendering.
+The `htmlReplaces` object contains CSS selectors as keys and HTML fragments as values: this is how 4leads does client-side rendering.
 
 ---
 
@@ -506,7 +506,7 @@ Keeps session alive. Must be called within 20-minute window (cookie Max-Age=1200
 1. **Cookie session expires every 20 minutes.** Use `/heartbeat?xhr=1` for keepalive.
 2. **Rate limiting:** No explicit rate limit observed, but 4leads is slow (~2-5s response times).
 3. **Pagination:** 0-based page numbers, default pageSize=25.
-4. **Hash system:** Two separate hash spaces — one for content entities (newsletters, funnels), another for email templates.
-5. **Email content:** Always retrieved via `/editor/email/preview/e/{hash}` — returns full HTML with template variables.
+4. **Hash system:** Two separate hash spaces: one for content entities (newsletters, funnels), another for email templates.
+5. **Email content:** Always retrieved via `/editor/email/preview/e/{hash}`: returns full HTML with template variables.
 6. **Statistics refresh:** Use POST to `postDetailStats` action to get fresh stats; cached data can be stale.
 7. **User ID:** Nicol's account = `15346`.

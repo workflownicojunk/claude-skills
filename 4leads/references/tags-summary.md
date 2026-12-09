@@ -1,4 +1,4 @@
-# 4leads Tags — Übersicht
+# 4leads Tags: Übersicht
 Stand: 2026-02-22 | 46 Tags total
 
 ## Nach Kategorie
@@ -91,7 +91,7 @@ Stand: 2026-02-22 | 46 Tags total
 2. **Naming inkonsistent:** Manche Tags mit Underscore (SY2.0_gekauft), manche mit Leerzeichen (SY3.0 gekauft)
 3. **FS/LS Pattern bei UTM:** Alle UTM-Tags tracken First Session und Last Session separat
 4. **INT Tags:** Interne Follow-Up-Steuerung (NORM = normaler Funnel, TYPEF = Typeform, VREG = Vorregistrierung)
-5. **2 neue Abo-Tags ohne Kontakte:** Abo_179€ und Abo_97€ wurden am 21.02.26 erstellt — vermutlich für neue Preisstufen
+5. **2 neue Abo-Tags ohne Kontakte:** Abo_179€ und Abo_97€ wurden am 21.02.26 erstellt: vermutlich für neue Preisstufen
 6. **Evergreen-Tags vorbereitet:** Webinar-Registrierung und -Teilnahme Evergreen existieren mit 0 Kontakten
 
 ### Connect-Abo-Segmentierung (5 Tags, Stand: 2026-03-05)

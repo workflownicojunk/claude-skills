@@ -1,4 +1,4 @@
-# SKR03 Kontenplan — Mandant 671912-20048 (Nicol Stanzel / Lightness Fitness)
+# SKR03 Kontenplan: Mandant 671912-20048 (Nicol Stanzel / Lightness Fitness)
 
 **Source:** DATEV Kontoblatt API v2 + revenue accounts, extracted 2026-02-22 (pre-EXTF-import state)
 **Account number format:** Internal = SKR03 × 10000 (e.g., 4400 → 44000000)

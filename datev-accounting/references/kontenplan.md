@@ -1,23 +1,23 @@
-# SKR03 Kontenplan — Lightness Fitness Stripe Accounts
+# SKR03 Kontenplan: Lightness Fitness Stripe Accounts
 
 ## Account Mapping Table
 
 | EXTF/SKR03 | DATEV Internal | Name | Type | VAT Rate | BU-Schluessel | Automatik |
 |------------|---------------|------|------|----------|---------------|-----------|
-| 1360 | 1360 | Stripe Verrechnungskonto | Asset | — | empty | No |
-| 1800 | 1800 | Bank (Sparkasse) | Asset | — | empty | No |
+| 1360 | 1360 | Stripe Verrechnungskonto | Asset | - | empty | No |
+| 1800 | 1800 | Bank (Sparkasse) | Asset | - | empty | No |
 | 8400 | 4400 | Erloese 19% USt | Revenue | 19% | empty | Yes |
-| 8338 | — | Erloese 7% USt | Revenue | 7% | empty | Yes |
+| 8338 | - | Erloese 7% USt | Revenue | 7% | empty | Yes |
 | 4970 | 6855 | Nebenkosten Geldverkehr | Expense | 19% | empty | Yes |
-| 70156 | 70156 | Rueckerstattungen | Revenue | — | empty | No |
-| 11000 | 11000 | Sammelkonto Debitor | Asset | — | A | No |
-| 4839 | 4839 | Sonstige Aufwendungen 13b | Expense | — | 3 | No |
+| 70156 | 70156 | Rueckerstattungen | Revenue | - | empty | No |
+| 11000 | 11000 | Sammelkonto Debitor | Asset | - | A | No |
+| 4839 | 4839 | Sonstige Aufwendungen 13b | Expense | - | 3 | No |
 
 ## BU-Schluessel Rules
 
 | Key | Meaning | When to use |
 |-----|---------|-------------|
-| (empty) | Standard | Automatikkonten (8400, 4970, 8338) — DATEV calculates VAT automatically |
+| (empty) | Standard | Automatikkonten (8400, 4970, 8338): DATEV calculates VAT automatically |
 | A | Automatik | Used by StB for debitor aggregate bookings |
 | 3 | Section 13b | Reverse charge (EU cross-border services, e.g., InnoNature) |
 | 9 | WRONG | NEVER use for these booking types |
@@ -33,7 +33,7 @@ Always use the EXTF/SKR03 column numbers when generating CSV files.
 
 ## Automatikkonten
 
-Accounts marked as "Automatik" (8400, 4970, 8338) automatically calculate VAT in DATEV. The BU-Schluessel must be left EMPTY for these accounts — adding a BU key would override the automatic tax calculation and produce incorrect results.
+Accounts marked as "Automatik" (8400, 4970, 8338) automatically calculate VAT in DATEV. The BU-Schluessel must be left EMPTY for these accounts: adding a BU key would override the automatic tax calculation and produce incorrect results.
 
 ## Stripe Transaction Flow
 

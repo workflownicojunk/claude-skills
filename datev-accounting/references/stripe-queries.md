@@ -118,8 +118,8 @@ ORDER BY 1;
 
 ## Important Notes
 
-1. All amounts in Stripe tables are in **cents** — divide by 100 for EUR.
-2. All timestamps are **Unix epoch seconds** — use `to_timestamp()` to convert.
+1. All amounts in Stripe tables are in **cents**: divide by 100 for EUR.
+2. All timestamps are **Unix epoch seconds**: use `to_timestamp()` to convert.
 3. The `created` column is stored as BIGINT (epoch), not TIMESTAMPTZ.
 4. Always use Supabase SQL instead of direct Stripe API (faster, no rate limits).
 5. NEVER create payment links, refunds, or modify subscriptions via these queries.

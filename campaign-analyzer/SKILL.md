@@ -3,7 +3,7 @@ name: campaign-analyzer
 description: Use when analyzing email campaign performance, comparing newsletter metrics, identifying top/low performers, optimizing send strategy, or making data-driven recommendations for Nicol Stanzel's 4leads email marketing. Also use when user asks about open rates, click rates, optout rates, campaign benchmarks, or funnel performance for the StrongerYou / Lightness Fitness email list.
 ---
 
-# Campaign Analyzer — Email Performance Intelligence
+# Campaign Analyzer: Email Performance Intelligence
 
 Analysiert die Performance von Nicol Stanzels E-Mail-Kampagnen (47 Newsletter, Oct 2025 - Feb 2026).
 Liefert datengetriebene Empfehlungen basierend auf Open/Click/Optout Metriken.
@@ -19,11 +19,11 @@ Liefert datengetriebene Empfehlungen basierend auf Open/Click/Optout Metriken.
 
 ## Workflow
 
-1. **Ueberblick:** Read `ref_newsletter_stats_summary.md` — Tabelle aller 47 Kampagnen
-2. **Muster erkennen:** Read `ref_performance_intelligence.md` — Top/Low Performer Analyse
-3. **Rohdaten:** Read `ref_newsletter_stats.json` — Vollstaendige Metriken pro Kampagne
-4. **Kontext:** Read `ref_customer_journey.md` — Wo im Funnel sitzt jede Kampagne?
-5. **Business Context:** Read `ref_master_context.md` — Produkte, Preise, Zielgruppe
+1. **Ueberblick:** Read `ref_newsletter_stats_summary.md`: Tabelle aller 47 Kampagnen
+2. **Muster erkennen:** Read `ref_performance_intelligence.md`: Top/Low Performer Analyse
+3. **Rohdaten:** Read `ref_newsletter_stats.json`: Vollstaendige Metriken pro Kampagne
+4. **Kontext:** Read `ref_customer_journey.md`: Wo im Funnel sitzt jede Kampagne?
+5. **Business Context:** Read `ref_master_context.md`: Produkte, Preise, Zielgruppe
 
 ## Analyse-Framework
 
@@ -70,9 +70,9 @@ Immer ableiten:
 
 ## Bekannte Erkenntnisse
 
-1. **Segmentierung ist der staerkste Hebel** — Kleine, gezielte Sendungen outperformen Breitband um 50-200%
-2. **5 Follow-Ups sind das Maximum** — Ab Mail 6+ steigen Optouts auf 3-7%
-3. **8 Webinar-Einladungen sind zu viele** — 4-5 reichen, Mail 1 und letzte als "staerkste"
+1. **Segmentierung ist der staerkste Hebel**: Kleine, gezielte Sendungen outperformen Breitband um 50-200%
+2. **5 Follow-Ups sind das Maximum**: Ab Mail 6+ steigen Optouts auf 3-7%
+3. **8 Webinar-Einladungen sind zu viele**: 4-5 reichen, Mail 1 und letzte als "staerkste"
 4. **"v2" Warm-Sequenzen performen 50-80% besser** als Breitband
 5. **Content-Mails mit persoenlichem Touch** haben die besten Click Rates (4.8%)
 6. **Wiederholungswebinare an die Gesamtliste** haben kaum Engagement (0.6% Click)

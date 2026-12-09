@@ -1,4 +1,4 @@
-# 4leads <> Airtable Integration — Empfehlungen
+# 4leads <> Airtable Integration: Empfehlungen
 
 **Generated:** 2026-02-22T03:40:00+01:00
 **Basis:** 32 Trigger-Typen, 34 Action-Typen, 11 bestehende Automations, 4 Follow-Up Funnels
@@ -102,7 +102,7 @@ n8n Workflow:
 ### Pull: n8n pollt 4leads (NICHT EMPFOHLEN)
 
 4leads hat kein offenes API. Session-basierte Requests sind fragil und brechen bei Cookie-Expiry.
-Polling erfordert Browser-Automation oder Session-Management — zu aufwändig.
+Polling erfordert Browser-Automation oder Session-Management: zu aufwändig.
 
 **Empfehlung:** Nur Push-Pattern verwenden.
 
@@ -187,9 +187,9 @@ n8n Workflow:
 
 ### Welche Automations zuerst mit Webhooks erweitern?
 
-1. **StrongerYou X.0 Willkommens-E-Mail [A3Xe]** — Jeder Kauf sollte in Airtable landen
-2. **Freebie x TW (2-2) [8VlR]** — Jeder Tripwire-Kauf sollte getrackt werden
-3. **Freebie x TW (1-2) [mBJ5]** — Jede neue Freebie-Anmeldung ist ein neuer Lead
+1. **StrongerYou X.0 Willkommens-E-Mail [A3Xe]**: Jeder Kauf sollte in Airtable landen
+2. **Freebie x TW (2-2) [8VlR]**: Jeder Tripwire-Kauf sollte getrackt werden
+3. **Freebie x TW (1-2) [mBJ5]**: Jede neue Freebie-Anmeldung ist ein neuer Lead
 
 ### Webhook-Body Format (Empfehlung)
 
@@ -217,9 +217,9 @@ Verknüpfung zum CRM über E-Mail-Adresse als gemeinsames Feld.
 
 ## Risiken & Hinweise
 
-1. **4leads hat kein offenes API** — Session-basierte Requests sind fragil
-2. **Webhook-URLs** in 4leads enthalten Zugriffsschlüssel — sicher aufbewahren
-3. **Rate Limits** der 4leads API sind unbekannt — konservativ starten
-4. **Cookie-Expiry** der Browser-Session (~20 Minuten) — kein Langzeit-Polling möglich
-5. **Automations NICHT deaktivieren** beim Erweitern — immer "Bearbeitung" Modus nutzen
-6. **4leads API korrekte URL:** `https://api.4leads.net/v1` — Bearer Token mit `4L.` Prefix
+1. **4leads hat kein offenes API**: Session-basierte Requests sind fragil
+2. **Webhook-URLs** in 4leads enthalten Zugriffsschlüssel: sicher aufbewahren
+3. **Rate Limits** der 4leads API sind unbekannt: konservativ starten
+4. **Cookie-Expiry** der Browser-Session (~20 Minuten): kein Langzeit-Polling möglich
+5. **Automations NICHT deaktivieren** beim Erweitern: immer "Bearbeitung" Modus nutzen
+6. **4leads API korrekte URL:** `https://api.4leads.net/v1`: Bearer Token mit `4L.` Prefix

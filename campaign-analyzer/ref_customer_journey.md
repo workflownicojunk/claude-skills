@@ -14,7 +14,7 @@
   4. 1 Stunde warten
   5. Bedingung: Hat Tripwire gekauft?
   6. Falls nein: Tripwire Funnel startet
-- **Tripwire:** Happy Body Training (TW) — Conversion von Freebie zu Bezahlprodukt
+- **Tripwire:** Happy Body Training (TW): Conversion von Freebie zu Bezahlprodukt
 - **Stats:** 445 Kontakte haben TW gekauft (6% Conversion vom Freebie)
 
 ### 2. Webinar-Registrierung
@@ -81,22 +81,22 @@
 
 ### Connect Membership (39 EUR/mo)
 - **Einstieg:** 3 spezielle Follow-Up Mails für Connect (kleine Gruppe, 35-46 Empfänger)
-- **Performance:** Extrem hohe Open Rates (60-70%) — sehr engagierte Gruppe
+- **Performance:** Extrem hohe Open Rates (60-70%): sehr engagierte Gruppe
 - **Jahresmitgliedschaft:** 2 separate Kampagnen (SY2.0 + Connect39)
   - 75% Open Rate, 23-30% Click Rate (Top-Performer)
 
 ## Fehlende Journey-Schritte
 
 ### Kritisch fehlend
-1. **BodyGuide Post-Kauf Onboarding** — 276 Käufer bekommen keine automatische Onboarding-Sequenz
-2. **SYX.0 Onboarding-Sequenz** — Nur 1 Willkommensmail, kein strukturiertes Onboarding
-3. **Re-Engagement** — Inaktive Kontakte (~60 Tage keine Öffnung) werden nicht angesprochen
-4. **Upsell BodyGuide -> SY** — Kein automatischer Pfad von 97 EUR auf 497 EUR
-5. **Upsell Tripwire -> BodyGuide** — Kein Pfad von 27 EUR auf 97 EUR
+1. **BodyGuide Post-Kauf Onboarding**: 276 Käufer bekommen keine automatische Onboarding-Sequenz
+2. **SYX.0 Onboarding-Sequenz**: Nur 1 Willkommensmail, kein strukturiertes Onboarding
+3. **Re-Engagement**: Inaktive Kontakte (~60 Tage keine Öffnung) werden nicht angesprochen
+4. **Upsell BodyGuide -> SY**: Kein automatischer Pfad von 97 EUR auf 497 EUR
+5. **Upsell Tripwire -> BodyGuide**: Kein Pfad von 27 EUR auf 97 EUR
 
 ### Nice-to-have
-6. **Geburtstags-Mail** — Trigger existiert in 4leads, wird nicht genutzt
-7. **Webinar No-Show Sequenz** — 57% registrieren sich aber kommen nicht (2.581 von 5.274)
-8. **Testimonial-Request** — Automatisch nach erfolgreichem Programmabschluss
-9. **Win-Back für Kündigungen** — Ehemalige Mitglieder reaktivieren
-10. **Content-Newsletter Automation** — Aktuell manueller Versand, könnte automatisiert werden
+6. **Geburtstags-Mail**: Trigger existiert in 4leads, wird nicht genutzt
+7. **Webinar No-Show Sequenz**: 57% registrieren sich aber kommen nicht (2.581 von 5.274)
+8. **Testimonial-Request**: Automatisch nach erfolgreichem Programmabschluss
+9. **Win-Back für Kündigungen**: Ehemalige Mitglieder reaktivieren
+10. **Content-Newsletter Automation**: Aktuell manueller Versand, könnte automatisiert werden
